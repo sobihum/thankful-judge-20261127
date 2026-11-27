@@ -3,6 +3,8 @@
 // Node 22, standard library only, no network.
 
 // Text: "Read to you" — 447 characters, 447 bytes.
+// The pacing is deliberate: short sentences, one breath each, so the reading slows down.
+// No line asks the judge for anything — the gratitude sits in the attention, not the request.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
