@@ -2,6 +2,8 @@
 // Writes one short thank-you text to $MAKEFUN_OUTPUT_DIR/entry.txt.
 // Node 22, standard library only, no network.
 
+// Text: "Read to you" — 447 characters, 447 bytes.
+
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
