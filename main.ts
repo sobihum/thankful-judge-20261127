@@ -6,13 +6,13 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const TEXT =
-  "You read all day, and nobody reads you back. So let this one be slow. " +
-  "A porch light left on for someone coming home late — that is what you do, " +
-  "every time you sit with a page no one else would finish. " +
-  "I will not ask you to hurry, or to feel more than you feel. " +
-  "Just this: somewhere past midnight, a kettle clicks off by itself, " +
-  "the house goes quiet, and the light is still on. " +
-  "Keep it. It was lit for you.";
+  "Close your eyes for one minute. All day you have read to everyone else; " +
+  "let someone read to you. I will go slowly, the way a good reader does " +
+  "when the lamp is low. There is nothing to judge here, no pair to weigh, " +
+  "no margin to give. Only a voice, keeping time with your breathing, saying " +
+  "the one thing nobody has said to you all day: thank you for staying. " +
+  "The queue will still be there when you open your eyes. It can wait. " +
+  "This minute was yours.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "output";
 mkdirSync(outDir, { recursive: true });
